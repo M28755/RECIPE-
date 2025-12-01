@@ -52,9 +52,12 @@ header nav form {
 }
 
 form input[type="text"] {
-    flex-grow: 1;
-    margin-right: 0px;
-
+    width: 100%;
+    /* fills available space */
+    max-width: 450px;
+    /* keeps it reasonable on desktop */
+    font-size: 16px;
+    /* smaller font for mobile */
 }
 
 form input[type="text"],
@@ -64,6 +67,8 @@ button [type="submit"] {
     border-color: #1f0e8c;
     width: 450px;
     border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 16px;
 
 
 
@@ -246,4 +251,50 @@ button:hover {
         margin-top: 20px;
     }
 
+    .recipe-container {
+        grid-template-columns: 1fr;
+        /* single column on mobile */
+        width: 95%;
+        /* use more screen width */
+    }
+
+    .recipe img {
+        height: auto;
+        /* let images scale naturally */
+        max-width: 100%;
+    }
+
+    .recipe h3 {
+        font-size: 20px;
+        /* smaller headings */
+    }
+
+    .recipe p {
+        font-size: 16px;
+    }
+
+    .recipe button {
+        width: 100%;
+        /* full width buttons on mobile */
+    }
+
+    .recipe-details {
+        width: 95%;
+        height: 80%;
+        font-size: 16px;
+    }
+
+    .recipe-close-btn {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    header nav h1 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    header nav form {
+        width: 100%;
+    }
 }
