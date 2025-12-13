@@ -239,8 +239,6 @@ button:hover {
     color: white;
 }
 
-
-
 @media screen and (max-width:600px) {
     header nav {
         flex-direction: column;
@@ -296,5 +294,11 @@ button:hover {
 
     header nav form {
         width: 100%;
+    }
+
+    .recent-searches {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 }
